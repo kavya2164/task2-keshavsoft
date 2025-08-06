@@ -1,0 +1,43 @@
+{% set title = "Home - MySite" %}
+{% extends "layout.njk" %}
+
+{% block content %}
+<section class="py-5 bg-light text-center">
+  <div class="container">
+    <h1 class="display-4">Welcome to MySite</h1>
+    <p class="lead">A simple, clean landing page built using Bootstrap 5.</p>
+    <a href="/about.html" class="btn btn-primary btn-lg mt-3">Learn More</a>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Feature One</h5>
+            <p class="card-text">Crisp and responsive layout for all devices.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Feature Two</h5>
+            <p class="card-text">Built with latest Bootstrap 5 components.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Feature Three</h5>
+            <p class="card-text">Modern, simple and clean interface design.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

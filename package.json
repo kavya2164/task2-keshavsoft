@@ -1,0 +1,20 @@
+{
+  "name": "my-site",
+  "version": "1.0.0",
+  "description": "JAMstack site using Nunjucks, Gulp, and Vite",
+  "homepage": "https://kavya2164.github.io/task2-keshavsoft",
+  "scripts": {
+    "build": "gulp build",
+    "start": "vite",
+    "dev": "gulp && vite",
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "del": "^7.0.0",
+    "gh-pages": "^6.0.0",
+    "gulp": "^4.0.2",
+    "gulp-nunjucks-render": "^2.2.3",
+    "nunjucks": "^3.2.4",
+    "vite": "^5.0.0"
+  }
+}

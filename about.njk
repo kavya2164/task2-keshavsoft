@@ -1,0 +1,42 @@
+{% set title = "About - MySite" %}
+{% extends "layout.njk" %}
+
+{% block content %}
+<section class="py-5 text-center bg-light">
+  <div class="container">
+    <h2>About Us</h2>
+    <p class="lead">We build clean and responsive websites using modern web technologies.</p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Design</h5>
+            <p class="card-text">We focus on user-centric, modern UI designs using Bootstrap.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Development</h5>
+            <p class="card-text">Responsive websites with clean HTML5 and CSS3 structure.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Deployment</h5>
+            <p class="card-text">We host projects on GitHub Pages or Netlify seamlessly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
